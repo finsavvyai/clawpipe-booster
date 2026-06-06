@@ -128,7 +128,7 @@ Every number on this page is reproducible from a clean checkout:
 - **268 tests pass** — `npx vitest run` output: `Test Files 15 passed (15) · Tests 268 passed (268)`
 - **246 rules at construction** — `node -e "console.log(new (require('@clawpipe/booster').Booster)().ruleCount)"`
 - **Zero runtime dependencies** — `package.json` has no `dependencies` field
-- **32.1 kB packed / 129.7 kB unpacked / 72 files** — `npm pack --dry-run`
+- **34.2 kB packed / 135.0 kB unpacked / 73 files** — `npm pack --dry-run`
 - **35 source `.ts` files, all ≤ 200 lines** — `find src -name "*.ts" ! -name "*.test.ts" | xargs wc -l`
 
 ## License
