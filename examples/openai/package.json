@@ -1,0 +1,14 @@
+{
+  "name": "clawpipe-booster-openai-example",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Wrap the OpenAI SDK with @clawpipe/booster to skip deterministic prompts.",
+  "type": "module",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "@clawpipe/booster": "^0.1.0",
+    "openai": "^4.0.0"
+  }
+}

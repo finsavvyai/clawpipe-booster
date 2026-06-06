@@ -1,0 +1,14 @@
+{
+  "name": "clawpipe-booster-anthropic-example",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Wrap the Anthropic SDK with @clawpipe/booster to skip deterministic prompts.",
+  "type": "module",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "@clawpipe/booster": "^0.1.0",
+    "@anthropic-ai/sdk": "^0.30.0"
+  }
+}

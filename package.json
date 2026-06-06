@@ -1,0 +1,59 @@
+{
+  "name": "@clawpipe/booster",
+  "version": "0.1.0",
+  "description": "Skip unnecessary LLM calls. The deterministic skip layer for production AI traffic — math, dates, regex, encoding, conversions resolved locally with zero LLM tokens.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "llm",
+    "ai",
+    "openai",
+    "anthropic",
+    "litellm",
+    "portkey",
+    "openrouter",
+    "cost-optimization",
+    "prompt-caching",
+    "deterministic",
+    "booster",
+    "skip"
+  ],
+  "author": "ClawPipe contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/finsavvyai/clawpipe-booster.git"
+  },
+  "bugs": {
+    "url": "https://github.com/finsavvyai/clawpipe-booster/issues"
+  },
+  "homepage": "https://github.com/finsavvyai/clawpipe-booster#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
